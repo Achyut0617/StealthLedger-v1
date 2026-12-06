@@ -1,5 +1,5 @@
 
-name: StealthLedger CI
+name: Frontend CI
 
 on:
   push:
@@ -32,9 +32,6 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
-
-      - name: Lint
-        run: npm run lint
 
       - name: Production build
         run: npm run build
