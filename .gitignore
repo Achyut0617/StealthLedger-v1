@@ -12,3 +12,5 @@ venv/
 .coverage
 htmlcov/
 test_dataset_3/benchmark_output/
+node_modules/
+dist/
